@@ -1,2 +1,4 @@
 - `catchball.op`: allow the player to use plugin commands.
 - `catchball.use`: allow the player to use catchball.
+- `catchball.get.block`: allow the player to get catchball by breaking blocks.
+- `catchball.get.entity`: allow the player to get catchball by animal dropping.
